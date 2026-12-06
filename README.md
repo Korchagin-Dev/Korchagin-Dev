@@ -30,7 +30,7 @@
 
 ---
 
-## 🛠 Стек и инструменты
+## Стек и инструменты
 
 <div align="center">
 
@@ -80,20 +80,6 @@ flowchart LR
 | 🔍 [SEO-кейс](https://github.com/ТВОЙ_НИК/репозиторий) | Рост трафика с X до Y за N месяцев | `GSC` `Ahrefs` |
 | 🤖 [GEO-кейс](https://github.com/ТВОЙ_НИК/репозиторий) | Как бренд попал в ответы AI | `Schema.org` `Контент` |
 
----
-
-##  GitHub статистика
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ТВОЙ_НИК&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ТВОЙ_НИК&layout=compact&theme=radical&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=ТВОЙ_НИК&theme=radical&hide_border=true" />
-
-</div>
-
----
 
 ##  Давайте работать вместе
 
