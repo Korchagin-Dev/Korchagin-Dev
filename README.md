@@ -4,7 +4,7 @@
 
 ### Делаю сайты, приложения и маркетинг, которые приводят клиентов
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Лендинги+которые+конвертируют;Приложения+от+идеи+до+релиза;SEO+что+выводит+в+топ;GEO-маркетинг+для+эпохи+AI-поиска" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Лендинги+которые+конвертируют;Приложения+от+идеи+до+релиза;SEO+что+выводит+в+топ;GEO-маркетинг+для+эпохи+AI-поиска" />
 
 <br>
 
