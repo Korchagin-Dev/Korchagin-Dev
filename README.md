@@ -2,12 +2,6 @@
 
 # Привет, я Игорь
 ### Делаю сайты, приложения и маркетинг, которые приводят клиентов
-<br>
-![Profile Views](https://komarev.com/ghpvc/?username=ТВОЙ_НИК&label=Просмотры+профиля&color=6C63FF&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/ТВОЙ_НИК?label=Подписчики&style=for-the-badge&color=ff6b6b)
-</div>
-
----
 
 ## Чем я занимаюсь
 
